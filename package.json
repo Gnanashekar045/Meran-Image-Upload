@@ -1,0 +1,20 @@
+{
+  "name": "meran-image-upload",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gnanashekar045/Meran-Image-Upload.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gnanashekar045/Meran-Image-Upload/issues"
+  },
+  "homepage": "https://github.com/Gnanashekar045/Meran-Image-Upload#readme",
+  "description": ""
+}
